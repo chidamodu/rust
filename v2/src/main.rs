@@ -57,8 +57,8 @@ fn main()
 {
     let a = 2;
     let b = 3;
-    let operation = "multiply";
-    
+    // let operation = "multiply";
+    let operation = std::env::args().nth(1).unwrap_or_default("add");  // Empty string if no args
     let result = match operation {
         "add" => add(a, b),
         "subtract" => subtract(a, b),
